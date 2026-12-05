@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Magnetka „Moje léky“</title>
+<meta name="description" content="Magnetka „Moje léky“... třeba i jako dárek k Vánocům. Seznam užívaných léků vždy po ruce pro záchranáře.">
+<meta property="og:title" content="Magnetka „Moje léky“">
+<meta property="og:description" content="Každá vteřina rozhoduje. Zachraňte svůj čas, pomozte záchranářům.">
+<meta property="og:type" content="website">
+<style>
+  :root {
+    --coral: #ed5a4d;
+    --coral-soft: #f2857c;
+    --coral-pale: #fdeeec;
+    --text: #2b2b2b;
+    --muted: #666;
+    --bg: #fffaf9;
+    --card: #ffffff;
+  }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body {
+    margin: 0;
+    font-family: system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
+    color: var(--text);
+    background: var(--bg);
+    line-height: 1.65;
+    font-size: 17px;
+  }
+  a { color: var(--coral); }
+  .wrap { max-width: 860px; margin: 0 auto; padding: 0 20px; }
+
+  header.top { background: var(--coral); color: #fff; }
+  header.top .wrap { padding-top: 14px; padding-bottom: 14px; }
+  header.top strong { display: block; font-size: 1.15rem; }
+  header.top span { opacity: .92; font-size: .95rem; }
+
+  nav { background: #fff; border-bottom: 1px solid #f1d6d3; position: sticky; top: 0; z-index: 5; }
+  nav .wrap { display: flex; gap: 22px; padding-top: 10px; padding-bottom: 10px; overflow-x: auto; }
+  nav a { text-decoration: none; color: var(--text); font-weight: 600; white-space: nowrap; font-size: .95rem; }
+  nav a:hover { color: var(--coral); }
+
+  .hero { padding: 36px 0 10px; text-align: center; }
+  .hero h1 { margin: 0 0 6px; font-size: clamp(1.9rem, 5vw, 2.7rem); color: var(--coral); line-height: 1.2; }
+  .hero p.sub { margin: 0 0 22px; font-size: 1.2rem; color: var(--muted); }
+  .hero img { width: 100%; max-height: 420px; object-fit: cover; border-radius: 14px; display: block; }
+
+  section { padding: 30px 0 6px; }
+  h2 { font-size: 1.6rem; margin: 0 0 14px; color: var(--coral); line-height: 1.25; }
+  h3 { font-size: 1.1rem; margin: 0 0 4px; }
+
+  .lead { font-size: 1.12rem; }
+
+  .cards { display: grid; gap: 14px; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); margin-top: 8px; }
+  .card { background: var(--card); border: 1px solid #f1d6d3; border-radius: 12px; padding: 18px 20px; }
+  .card p { margin: 0; color: var(--muted); font-size: .98rem; }
+
+  .prices { display: grid; gap: 14px; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); margin: 14px 0; }
+  .price { background: var(--coral-pale); border-radius: 12px; padding: 18px 20px; }
+  .price .amount { font-size: 1.6rem; font-weight: 700; color: var(--coral); display: block; }
+  .price small { color: var(--muted); }
+
+  ul.list { padding-left: 20px; }
+  ul.list li { margin-bottom: 6px; }
+
+  .box { background: var(--card); border-left: 5px solid var(--coral-soft); border-radius: 8px; padding: 16px 20px; margin: 16px 0; }
+  code { background: #f5eceb; padding: 2px 6px; border-radius: 4px; }
+
+  .cta { text-align: center; padding: 34px 0; }
+  .cta p { font-size: 1.15rem; margin-bottom: 18px; }
+  .btn { display: inline-block; background: var(--coral); color: #fff; padding: 13px 26px; border-radius: 999px; text-decoration: none; font-weight: 700; }
+  .btn:hover { background: #d94a3e; }
+
+  footer { background: #2b2b2b; color: #eee; margin-top: 30px; }
+  footer .wrap { padding-top: 26px; padding-bottom: 26px; display: flex; flex-wrap: wrap; gap: 20px 40px; justify-content: space-between; }
+  footer a { color: #fff; }
+  footer p { margin: 0 0 4px; }
+</style>
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap">
+    <strong>Každá vteřina rozhoduje.</strong>
+    <span>Zachraňte svůj čas, pomozte záchranářům.</span>
+  </div>
+</header>
+
+<nav>
+  <div class="wrap">
+    <a href="#uvod">Magnetka</a>
+    <a href="#sluzby">Naše služby</a>
+    <a href="#pro-koho">Pro koho</a>
+    <a href="#objednavka">Jak objednat</a>
+    <a href="#cena">Cena a výroba</a>
+    <a href="#aktualizace">Aktualizace</a>
+    <a href="#kontakt">Kontakt</a>
+  </div>
+</nav>
+
+<main>
+  <div class="wrap">
+
+    <div class="hero" id="uvod">
+      <h1>Magnetka „Moje léky“</h1>
+      <p class="sub">…třeba i jako dárek k Vánocům</p>
+      <!-- Nahraj fotku do repozitáře jako foto.jpg. Když chybí, obrázek se jen skryje. -->
+      <img src="foto.jpg" alt="Magnetka Moje léky" onerror="this.style.display='none'">
+    </div>
+
+    <section>
+      <p class="lead">Když dorazí pomoc a Vy nemáte sílu ani prostor a čas něco vysvětlovat, Vaše léky promluví za Vás. Seznam užívaných přípravků zdravotníkům rychle napoví o Vašem dlouhodobém zdravotním stavu a pomůže jim snáze odhalit příčinu náhlého zhoršení.</p>
+    </section>
+
+    <section id="sluzby">
+      <h2>Naše služby</h2>
+      <p>Zhotovíme magnetku „Moje léky“ formátu A6 (= cca 10 × 15 cm) jako přehledný seznam Vašich léků za cenu <strong>400,- Kč</strong>.</p>
+      <p>Nebo <strong>MAXIMAGNETKU</strong> cca 10 × 21 cm za cenu <strong>500,- Kč</strong>.</p>
+      <p>Magnetka drží na kovových plochách, například na lednici nebo kovové skříňce. Nikam se nezatoulá a zůstává na očích právě ve chvíli, kdy záleží na každé vteřině.</p>
+    </section>
+
+    <section id="pro-koho">
+      <h2>Pro koho se magnetka hodí</h2>
+      <div class="cards">
+        <div class="card">
+          <h3>Senioři a chronicky nemocní</h3>
+          <p>Pro každého, kdo užívá více léků denně a chce mít jejich přehled vždy po ruce.</p>
+        </div>
+        <div class="card">
+          <h3>Lidé žijící sami</h3>
+          <p>Pokud se jejich stav zhorší, nemusí být nablízku nikdo, kdo by záchranářům sdělil, jaké léky užívají.</p>
+        </div>
+        <div class="card">
+          <h3>Rodiny a pečující</h3>
+          <p>Praktická pomůcka do domácnosti rodičů či prarodičů, která usnadní orientaci při akutní návštěvě lékaře nebo výjezdu záchranky.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="objednavka">
+      <h2>Jak objednat magnetku „Moje léky“</h2>
+      <p>Objednávku pošlete e-mailem na adresu <a href="mailto:moje-leky@seznam.cz"><strong>moje-leky@seznam.cz</strong></a></p>
+      <p>Uveďte:</p>
+      <ul class="list">
+        <li>Jméno a příjmení,</li>
+        <li>rok narození,</li>
+        <li>seznam užívaných léků – název léku, sílu a dávkování (např. <code>Digoxin 0,25 1-0-0</code>),</li>
+        <li>kontaktní telefon – použijeme jej pouze v případě, že bude potřeba něco upřesnit.</li>
+      </ul>
+      <div class="box">Objednávce věnujeme maximální pozornost – Vámi poskytnutý seznam užívaných léků kontroluje lékař.</div>
+    </section>
+
+    <section id="cena">
+      <h2>Cena a výroba</h2>
+      <p>Ihned po obdržení platby na účet <strong>670100-2201440554/6210</strong> magnetku zadáme do výroby. Do zprávy pro příjemce uveďte Vaše jméno a příjmení, do variabilního symbolu rok Vašeho narození.</p>
+      <div class="prices">
+        <div class="price">
+          <h3>Standardní magnetka</h3>
+          <span class="amount">450 Kč</span>
+          <small>do 10 léků včetně · v ceně je 50 Kč za balné a poštovné</small>
+        </div>
+        <div class="price">
+          <h3>Maximagnetka</h3>
+          <span class="amount">550 Kč</span>
+          <small>nad 10 užívaných léků · v ceně 50 Kč za balné a poštovné</small>
+        </div>
+      </div>
+      <p><small style="color:var(--muted)">Odesláním objednávky berete na vědomí zásady zpracování osobních údajů.</small></p>
+    </section>
+
+    <section id="aktualizace">
+      <h2>Změnili Vám léky? Aktualizujeme obratem</h2>
+      <p>Pokud se Vaše medikace změní, ozvěte se správci služby e-mailem na <a href="mailto:moje-leky@seznam.cz">moje-leky@seznam.cz</a> nebo telefonicky na čísla <a href="tel:+420602251796">602 251 796</a> či <a href="tel:+420607702314">607 702 314</a>. Aktualizaci magnetky zajistíme obratem.</p>
+      <div class="prices">
+        <div class="price">
+          <h3>Aktualizace standardní magnetky</h3>
+          <span class="amount">350 Kč</span>
+          <small>50 Kč je za poštovné a balné</small>
+        </div>
+        <div class="price">
+          <h3>Aktualizace maximagnetky</h3>
+          <span class="amount">450 Kč</span>
+          <small>50 Kč je za poštovné a balné</small>
+        </div>
+      </div>
+    </section>
+
+    <div class="cta">
+      <p>Mějte přehled po ruce dřív, než ho bude někdo potřebovat.<br>Pořiďte magnetku „Moje léky“ sobě nebo svým blízkým ještě dnes.</p>
+      <a class="btn" href="mailto:moje-leky@seznam.cz?subject=Objednávka%20magnetky%20Moje%20léky">Objednat e-mailem</a>
+    </div>
+
+  </div>
+</main>
+
+<footer id="kontakt">
+  <div class="wrap">
+    <div>
+      <p><strong>Kontakt</strong></p>
+      <p><a href="mailto:moje-leky@seznam.cz">moje-leky@seznam.cz</a></p>
+      <p><a href="tel:+420607702314">607 702 314</a>, <a href="tel:+420602251796">602 251 796</a></p>
+    </div>
+    <div>
+      <p><strong>Magnetka „Moje léky“</strong></p>
+      <p>Každá vteřina rozhoduje.</p>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>
